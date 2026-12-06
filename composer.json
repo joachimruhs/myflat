@@ -32,7 +32,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "myflat",
-            "version": "1.5.7",
+            "version": "1.5.8",
             "Package": {
                 "providesPackages": {}
             }
